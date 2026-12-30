@@ -5,3 +5,5 @@ __pycache__
 *.py[cod]
 .git
 data/
+.pytest_cache
+tests/
